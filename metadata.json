@@ -1,0 +1,7 @@
+{
+  "name": "PolySolve AI - Academic Excellence",
+  "description": "Premium problem-solving companion with multi-language support, high-level reasoning, and interactive visualizations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
